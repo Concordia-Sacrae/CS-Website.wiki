@@ -1,2 +1,1 @@
-Welcome to the CS-Website wiki!
-* [[Requirements]]
+This Wiki is intended to document the requirements, collaboration, design, and implementation of the Website.
